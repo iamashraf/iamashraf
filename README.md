@@ -7,6 +7,9 @@ These days, I've been interested in agentic systems. To such systems, I ask the 
 ### Agentic systems
 
 - [**Synapse**](https://github.com/iamashraf/synapse): a multi-agent system where each conversation occurs on a path that you can trace in advance and play back later. The agent will request a hand-off or action but the decision is made by another service. There are guardrails and evals and traces.
+
+### Security and identity
+
 - [**service-service-mtls**](https://github.com/iamashraf/service-service-mtls): a demo application showing how one service can identify itself and what actions it’s allowed to perform. A token without its corresponding cert or private key is worthless.
 
 ### Voice and telephony
