@@ -12,6 +12,7 @@ These days, I've been interested in agentic systems. To such systems, I ask the 
 ### Voice and telephony
 
 - [**call-insights**](https://github.com/iamashraf/call-insights): call analysis for FreeSWITCH that runs fully local. Whisper transcribes, an analyzer LLM scores the call with quoted evidence, and a judge LLM reviews the score. Audio comes from [mod_audio_tap](https://github.com/iamashraf/mod_audio_tap), a listen-only FreeSWITCH module that streams calls over TLS.
+- [**multus-sip-stack**](https://github.com/iamashraf/multus-sip-stack): a SIP voice stack on ordinary Kubernetes. Kamailio dispatches calls to FreeSWITCH, and Multus gives them a real voice-VLAN address, so there is no `hostNetwork` and RTP goes straight to the SBC. Scripts check from a real packet capture that audio flows and no pod IP leaks into SIP or SDP.
 
 ### Retrieval (RAG)
 
